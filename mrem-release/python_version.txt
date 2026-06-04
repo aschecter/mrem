@@ -1,6 +1,0 @@
-Python 3.13.9
-
-Both the core analysis environment (requirements.txt) and the data-acquisition
-environment (requirements-notebooks.txt) were tested under CPython 3.13.9 on
-Windows. The code uses no platform-specific calls and is expected to run on
-macOS and Linux under the same Python minor version.
