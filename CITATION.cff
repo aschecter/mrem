@@ -8,10 +8,8 @@ abstract: >-
   data.
 type: software
 authors:
-  # TODO: confirm full author list, ORCIDs, and affiliations before release.
   - family-names: Schecter
     given-names: Aaron
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
 keywords:
   - relational event models
   - finite mixture models
@@ -20,16 +18,11 @@ keywords:
   - behavioral heterogeneity
   - mechanism inference
 license: MIT
-# TODO: fill in once the paper is accepted.
-# version: "1.0.0"
-# date-released: "2026-01-01"
-# doi: "10.xxxx/xxxxx"
 preferred-citation:
-  type: article
+  type: unpublished
   title: "A Mixture Relational Event Model for Latent Behavioral Types in Sequential Trace Data"
   authors:
     - family-names: Schecter
       given-names: Aaron
-  # journal: "MIS Quarterly"
-  # year: 2026
-  # doi: "10.xxxx/xxxxx"
+  status: in-preparation
+  year: 2026

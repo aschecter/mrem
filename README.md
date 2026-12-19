@@ -3,9 +3,8 @@
 Replication code for the paper *"A Mixture Relational Event Model for Latent
 Behavioral Types in Sequential Trace Data."*
 
-> **Status:** working paper / under review. Citation details (authors, year,
-> venue, DOI) in `CITATION.cff` are placeholders pending acceptance — please
-> update them before any public release.
+> **Status:** working paper. Code and results may change until a tagged release
+> says otherwise. Citation details in `CITATION.cff` will be completed on publication.
 
 ## What this repository provides
 
@@ -146,7 +145,7 @@ separately by the authors would be licensed **CC-BY 4.0**.
 ## Citing
 
 If you use this code, please cite the paper. See `CITATION.cff` for the
-machine-readable record (citation details are placeholders pending acceptance).
+machine-readable record (it will be completed on publication).
 
 ## Contact
 
